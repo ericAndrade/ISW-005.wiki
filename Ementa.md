@@ -12,3 +12,4 @@ ZELDMAN, J. Designing with Web Standards. Indianápolis: New Riders, 2009.
 ## Outros
 W3Schools Online Web Tutorials. Disponível em: http://www.w3schools.com/. Acesso em: 20 nov. 2012.
 AITKEN, D. HTML5 Tutorial. Disponível em: http://www.html-5-tutorial.com/. Acesso em: 20 nov. 2012.
+Contato com o professor: dividindoparasomar@gmail.com, professor Sobrino
